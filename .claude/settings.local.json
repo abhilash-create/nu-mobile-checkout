@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__mcp-registry__search_mcp_registry",
+      "Bash(npm install)",
+      "mcp__Claude_Preview__preview_start",
+      "WebFetch(domain:www.figma.com)",
+      "Bash(python3 -m json.tool)",
+      "Bash(ls -lh \"/Users/abhilash/Desktop/MCP/1440 - CART.png\" \"/Users/abhilash/Desktop/MCP/Cart & Checkout Simplified Final \\(Copy\\).png\" \"/Users/abhilash/Desktop/MCP/01 Cart - Accout Setup.png\")",
+      "Bash(open http://localhost:3000)",
+      "Bash(npm run dev)",
+      "Bash(gh --version)",
+      "Bash(git --version)",
+      "Bash(npm install --save-dev gh-pages)",
+      "Bash(git init)",
+      "Bash(git add .)",
+      "Bash(git commit -m \"Initial commit — Nu Mobile checkout app\")"
+    ]
+  }
+}
